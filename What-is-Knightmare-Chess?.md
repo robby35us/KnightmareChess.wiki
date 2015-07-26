@@ -1,4 +1,4 @@
-    "Knightmare Chess" refers to a set of cards that compliment traditional 
+"Knightmare Chess" refers to a set of cards that compliment traditional 
 chess that is published by Steve Jackson Games. As printed on the box "Move 
 a piece. Play a card. Chess will never be the same." As the explanation 
 continues, "The cards break the rules in wild and unpredictable ways. Some 
